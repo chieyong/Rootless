@@ -447,17 +447,6 @@ footer {
   min-width: 4.5rem;
 }
 
-.unverified {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.375rem;
-  font-size: 0.75rem;
-  color: var(--red);
-  border: 1px solid var(--red);
-  border-radius: 999px;
-  padding: 0.125rem 0.5rem;
-}
-
 .tune-notes {
   font-size: 0.8125rem;
   color: var(--text-dim);

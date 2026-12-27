@@ -60,10 +60,11 @@ keys. "Practise this tune" gives a five-question round.
 
 ### The changes are unverified
 
-Every tune ships with `verified: false` and says so in the app. The changes are
-written from the versions most commonly played, and each tune's `notes` field
-lists the bars that differ between charts - exactly the ones worth checking
-first. Only chord changes are stored: no melodies, no lyrics.
+Every tune ships with `verified: false`. That flag lives in the data only; the
+app does not show it. The changes are written from the versions most commonly
+played, and each tune's `notes` field lists the bars that differ between
+charts - exactly the ones worth checking first. Only chord changes are stored:
+no melodies, no lyrics.
 
 ### The four quiz types
 

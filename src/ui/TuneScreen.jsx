@@ -79,9 +79,6 @@ export default function TuneScreen({ tune: original, onBack, onQuiz }) {
       <p className="tagline">
         {tune.composer} &middot; {keyName(parseKey(tune.key))} &middot; {tune.form.join('')} &middot; {bars.length} bars
       </p>
-      {!tune.verified && (
-        <p><span className="unverified">unverified changes</span></p>
-      )}
 
       <div className="card">
         <div className="transport">

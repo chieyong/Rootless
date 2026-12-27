@@ -18,14 +18,12 @@ function TuneList({ onOpen }) {
           <h3>{tune.title}</h3>
           <p>
             {tune.key} &middot; {tune.form.join('')} &middot; {barCount(tune)} bars
-            {tune.verified ? '' : ' · unverified'}
           </p>
         </button>
       ))}
       <p className="tune-notes">
-        The changes are written from the versions most commonly played and are
-        marked unverified until you have checked them. Each tune lists the bars
-        that differ between charts.
+        The changes are written from the versions most commonly played. Each tune
+        lists the bars that differ between charts.
       </p>
     </main>
   );
