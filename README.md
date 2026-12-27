@@ -32,8 +32,13 @@ open the network URL shown in the terminal.
 
 ## Deploying
 
-`netlify.toml` is set up for Netlify: connect the repository and it builds with
-`npm run build` and publishes `dist/`. On the phone, open the site in Safari and
+Every push to `main` builds the app and puts it on Firebase Hosting, through
+`.github/workflows/deploy.yml`. It needs one repository secret,
+`FIREBASE_SERVICE_ACCOUNT`: the service account key of the Firebase project.
+Until rootless.vizcraft.nl has moved, Netlify also still builds from
+`netlify.toml`.
+
+On the phone, open the site in Safari and
 use Share -> Add to Home Screen; the app then runs full screen and works offline.
 
 ## The Changes module
